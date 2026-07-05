@@ -1,0 +1,6 @@
+{
+  "name": "不急",
+  "description": "“人生是长跑，不是冲刺。”《不急》个人博客网站，专注于慢节奏、有温度的文字阅读与深度思考。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
